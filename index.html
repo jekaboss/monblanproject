@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>monblanproject</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+	<div class="header">
+		<div class="container">
+			<div class="header-inner">
+				<div class="logo">
+					<img src="img/logo.svg" alt="Logo">
+				</div>
+				<div class="header-content">
+					<div class="header">
+						<!-- Top row -->
+						<div class="top-row">
+							<div class="title">monblanproject</div>
+							<button class="start-btn">Start on 17-02-2016</button>
+						</div>
+						<div class="stats">
+							<div class="stat-item">
+								<span class="stat-number">870</span>
+								<span class="stat-label">posts</span>
+							</div>
+							<div class="stat-item">
+								<span class="stat-number">11,787</span>
+								<span class="stat-label">followers</span>
+							</div>
+							<div class="stat-item">
+								<span class="stat-number">112</span>
+								<span class="stat-label">following</span>
+							</div>
+						</div>
+					</div>
+					<div class="date-section">
+						<span class="date-label">Date</span>
+						<div class="date-input">
+							<span style="color:#777; margin-right:6px;">from</span>
+							<input type="date" class="date-picker" placeholder="dd.mm.yyyy">
+							<span class="calendar-icon" role="button" aria-label="Open calendar"></span>
+						</div>
+						<div class="date-input">
+							<input type="date" class="date-picker" value="2016-08-09">
+							<span class="calendar-icon" role="button" aria-label="Open calendar"></span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container-main">
+		<div class="view-switcher">
+			<button class="switch-btn" data-view="grid" aria-label="Grid view">
+				<span class="grid-icon">
+					<span></span><span></span><span></span>
+					<span></span><span></span><span></span>
+					<span></span><span></span><span></span>
+				</span>
+			</button>
+			<button class="switch-btn active" data-view="list" aria-label="List view">
+				<span class="list-icon">
+					<span></span>
+					<span></span>
+					<span></span>
+				</span>
+			</button>
+		</div>
+		<div class="items-grid">
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/1.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/2.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view hidden">
+				<div class="item-thumb">
+					<img src="img/3.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view hidden">
+				<div class="item-thumb">
+					<img src="img/4.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/5.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/6.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/7.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/8.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/9.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/10.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/11.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/12.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/13.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/14.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/15.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/16.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+			<div class="item-card grid-view">
+				<div class="item-thumb">
+					<img src="img/17.png" alt="Item image">
+				</div>
+				<div class="item-info">
+					<div class="item-section">
+						<div class="item-title">Today</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>128</span>
+							<span class="stat"><span class="icon icon-chat"></span>31</span>
+						</div>
+					</div>
+					<div class="item-section">
+						<div class="item-title">9-08-2016</div>
+						<div class="item-stats">
+							<span class="stat"><span class="icon icon-heart"></span>67</span>
+							<span class="stat"><span class="icon icon-chat"></span>22</span>
+						</div>
+					</div>
+					<div class="item-section section-bottom">
+						<div class="item-title">Image upload</div>
+						<div class="item-subtitle">11-04-2016</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="load-more-wrap">
+			<button class="load-more">LOAD MORE</button>
+		</div>
+	</div>
+	<script src="js/script.js"></script>
+</body>
+</html>
